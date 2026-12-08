@@ -1,0 +1,8 @@
+{
+  "name": "EDGECASE PILOT",
+  "description": "Autonomous AI Quality Engineering Platform for Web and Android testing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
